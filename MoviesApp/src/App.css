@@ -1,0 +1,4 @@
+.app { padding: 20px; max-width: 1200px; margin: 0 auto; }
+button { padding: 10px; background: #007bff; color: white; border: none; cursor: pointer; border-radius: 4px; }
+a { color: #007bff; text-decoration: none; }
+a:hover { text-decoration: underline; }

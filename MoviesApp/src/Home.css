@@ -1,0 +1,3 @@
+.search { text-align: center; margin: 20px 0; }
+.movies { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
+input { padding: 10px; border: 1px solid #ddd; border-radius: 4px; }

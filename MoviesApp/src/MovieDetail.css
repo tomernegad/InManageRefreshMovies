@@ -1,0 +1,4 @@
+.detail-container { max-width: 800px; margin: 0 auto; padding: 20px; }
+.detail-container img { max-width: 300px; height: auto; border-radius: 8px; }
+.detail-container h1 { margin: 20px 0; }
+.detail-container p { margin: 10px 0; }
